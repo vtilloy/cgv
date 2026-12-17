@@ -1,4 +1,4 @@
-# Circular Genome Viewer
+# Circular Genome Viewer (CGV)
 
 Circular map from bacterial GenBank file
 

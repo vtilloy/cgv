@@ -13,7 +13,7 @@ from matplotlib.patches import Patch
 from pycirclize import Circos
 from pycirclize.parser import Genbank
 
-EXAMPLE = Path(__file__).parent / "example_data" / "Staph_aureus_NCTC 8325.gb"
+EXAMPLE = Path(__file__).parent / "example_data" / "Salmonella-P-stx-12.gb"
 COLORS = {"fwd": "#3b6fb6", "rev": "#c2513f", "rRNA": "#2a9d5c", "tRNA": "#e0a526",
           "amr": "#7b2cbf", "gc": "#555555", "skew+": "#2a9d8f", "skew-": "#e76f51"}
 
@@ -154,7 +154,7 @@ st.caption("Upload a bacterial GenBank file to see genes on both strands, rRNA/t
 
 with st.sidebar:
     upload = st.file_uploader("GenBank file", type=["gb", "gbk", "gbff", "genbank"])
-    if st.button("Load example (Staphylococcus aureus NCTC_8325 .gb)", use_container_width=True):
+    if st.button("Load example (Salmonella P-stx-12 .gb)", use_container_width=True):
         st.session_state["data"] = EXAMPLE.read_bytes()
         st.session_state["name"] = EXAMPLE.name
     st.divider()
