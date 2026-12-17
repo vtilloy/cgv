@@ -4,8 +4,11 @@
 ---
 
 ## Introduction
-Circular map vizualization tool from bacterial GenBank file.
-CGV use pyCirclize and Streamlit
+Upload a bacterial GenBank file and get a nice publication style circular map and cool stats including CDS on both strands, rRNA and tRNA, GC content and resistance genes. 
+
+This tool works with pyCirclize and Streamlit
+
+![Circular map of Salmonella enterica subsp. enterica serovar Typhi P-stx-12](docs/screenshot.png)
 
 
 ---
