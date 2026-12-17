@@ -1,15 +1,13 @@
 # Circular Genome Viewer (CGV)
 
-
 ---
 
 ## Introduction
 Upload a bacterial GenBank file and get a nice publication style circular map and cool stats including CDS on both strands, rRNA and tRNA, GC content and resistance genes. 
 
-This tool works with pyCirclize and Streamlit
+This tool works with [pyCirclize](https://github.com/moshi4/pyCirclize) and [Streamlit](https://github.com/streamlit/streamlit).
 
 ![Circular map of Salmonella enterica subsp. enterica serovar Typhi P-stx-12](docs/screenshot.png)
-
 
 ---
 
@@ -36,7 +34,6 @@ We welcome contributions to the tool. If such case you can do one of the followi
 * Use issues to submit your questions 
 * Fork the project, do your developments and submit a pull request
 * Contact us (see email below) 
-
 
 ---
 
