@@ -13,7 +13,12 @@ from matplotlib.patches import Patch
 from pycirclize import Circos
 from pycirclize.parser import Genbank
 
+ROOT = Path(__file__).parent
+
 EXAMPLE = Path(__file__).parent / "example_data" / "Salmonella-P-stx-12.gb"
+
+VERSION = (ROOT / "VERSION").read_text().strip()
+
 COLORS = {"fwd": "#3b6fb6", "rev": "#c2513f", "rRNA": "#2a9d5c", "tRNA": "#e0a526",
           "amr": "#7b2cbf", "gc": "#555555", "skew+": "#2a9d8f", "skew-": "#e76f51"}
 
@@ -163,6 +168,10 @@ with st.sidebar:
                            help="Keyword match on /gene and /product (bla, tet, aac, van, mec, erm…). "
                                 "A quick screen, not a substitute for AMRFinderPlus or CARD.")
     show_labels = st.checkbox("Label resistance genes", value=True, disabled=not show_amr)
+    st.divider()
+    st.caption(f"Circular Genome Viewer · v{VERSION}")
+    st.caption(f"https://gitlab.com/vtilloy/cgv")
+
 
 if upload is not None:
     st.session_state["data"], st.session_state["name"] = upload.getvalue(), upload.name
