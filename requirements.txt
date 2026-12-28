@@ -1,0 +1,4 @@
+streamlit>=1.36
+pycirclize>=1.10,<2
+plotly>=5.20
+numpy
