@@ -1,5 +1,8 @@
 # Circular Genome Viewer (CGV)
 
+![CGV version](https://img.shields.io/badge/CGV%20version-1.0.0-blue)
+[![The GNU General Public License, Version 3.0](https://img.shields.io/badge/license-GPL3-yellow.svg)](http://www.gnu.org/licenses/gpl-3.0.txt)
+
 ---
 
 ## Introduction
@@ -12,6 +15,13 @@ This tool works with [pyCirclize](https://github.com/moshi4/pyCirclize) and [Str
 ---
 
 ## Quick Start
+
+* Online version:
+[CGV app](https://circulargenomeviewer.streamlit.app/)
+
+
+* Local version:
+
 ```bash
 git clone https://gitlab.com/vtilloy/cgv.git
 cd cgv
