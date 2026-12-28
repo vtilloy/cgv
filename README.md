@@ -12,6 +12,13 @@ This tool works with [pyCirclize](https://github.com/moshi4/pyCirclize) and [Str
 ---
 
 ## Quick Start
+
+* Online version:
+[CGV app](https://circulargenomeviewer.streamlit.app/)
+
+
+* Local version:
+
 ```bash
 git clone https://gitlab.com/vtilloy/cgv.git
 cd cgv
