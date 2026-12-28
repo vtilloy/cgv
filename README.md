@@ -1,5 +1,8 @@
 # Circular Genome Viewer (CGV)
 
+[![CGV version](https://img.shields.io/badge/pipeline%20version-1.0.0-red)]
+[![The GNU General Public License, Version 3.0](https://img.shields.io/badge/license-GPL3-yellow.svg)](http://www.gnu.org/licenses/gpl-3.0.txt)
+
 ---
 
 ## Introduction
